@@ -1,15 +1,88 @@
-body{
-    margin: auto;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-#taskForm{
-    width: 400px;
-    margin: 40px auto;
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f3f5;
+  color: #333;
+  padding: 30px 15px;
 }
 
-.form-wrapper {
+.container {
+  max-width: 750px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #2d3047;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+form {
   display: flex;
-  justify-content: center; 
-  align-items: center;     
-  min-height: 100vh;
+  flex-direction: column;
+  gap: 10px;
 }
+
+input, select, button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+button {
+  background-color: #028090;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #026b78;
+}
+
+#taskList {
+  list-style: none;
+}
+
+#taskList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  margin-bottom: 12px;
+  background-color: #f1f3f5;
+  border-radius: 6px;
+}
+
+#taskList li p {
+  margin-top: 6px;
+}
+
+#taskList select {
+  max-width: 150px;
+}
+
+@media (max-width: 550px) {
+  #taskList li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+

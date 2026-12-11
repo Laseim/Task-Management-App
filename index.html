@@ -1,40 +1,76 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-    <title>Time Managemnet App</title> 
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <h2>Task Manager</h2>
-    <!-- <div class="form-wrapper"> -->
-    <form id="taskForm"></form>
-         <label for="taskName">Task Name:</label>
-         <input type="text" id="taskName" placeholder="Enter Task Name" required>
+
+  <main class="container">
+    <h1>Task Tracker</h1>
+
     
+    <section>
+      <h2>Add a New Task</h2>
 
+      <form id="taskForm">
+        <label for="taskName">Task Name:</label>
+        <input type="text" id="taskName" required>
 
-         <label for="catergory">Category:</label>
-         <input type="text" id="category" placeholder="Enter category" required>
+        <label for="category">Category:</label>
+        <select id="category" required>
+          <option value="">Choose a category</option>
+          <option value="Work">Work</option>
+          <option value="School">School</option>
+          <option value="Personal">Personal</option>
+        </select>
 
-         <label for="deadline">Deadline:</label>
-         <input type="date" id="deadline" required>\
+        <label for="deadline">Deadline:</label>
+        <input type="date" id="deadline" required>
 
-         <label for="status">Initial Status:</label>
-         <select id="status">
-            <option value="pending">Pending</option>
-            <option value="In progress">In progress</option>
-            <option value="Complete">Complete</option>
-         </select>
+        <label for="status">Initial Status:</label>
+        <select id="status" required>
+          <option value="Pending">Pending</option>
+          <option value="In Progress" selected>In Progress</option>
+          <option value="Completed">Completed</option>
+        </select>
 
-         <button type="submit">Add Task</button>
+        <button type="submit">Add Task</button>
+      </form>
+    </section>
+
+   
+    <section>
+      <h2>Filter Tasks</h2>
+
+      <label for="categoryFilter">Filter by Category:</label>
+      <select id="categoryFilter">
+        <option value="All">All Categories</option>
+        <option value="Work">Work</option>
+        <option value="School">School</option>
+        <option value="Personal">Personal</option>
+      </select>
+
+      <label for="statusFilter">Filter by Status:</label>
+      <select id="statusFilter">
+        <option value="All">All Statuses</option>
+        <option value="Pending">Pending</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Completed">Completed</option>
+        <option value="Overdue">Overdue</option>
+      </select>
+    </section>
+
     
-    </form>
-    <!-- </div> -->
-    <h2>My Task List</h2>
-       
+    <section>
+      <h2>My Tasks</h2>
+      <ul id="taskList"></ul>
+    </section>
+  </main>
+
 </body>
 </html>
